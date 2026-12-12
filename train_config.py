@@ -4,8 +4,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[0]
 RUNS = REPO / "runs"          
 RESULTS = REPO / "results"    
-PREV = REPO / "previous_runs"                      # copied csv/json of the old project
-OLD_RUNS = REPO.parents[1] / "VisDrone_YOLO" / "runs"  # old project weights (not in git)
+PREV = REPO / "previous_runs"                      # old project runs: csv/json/plots + weights/ (weights not in git)
 
 
 
@@ -30,6 +29,12 @@ BASE = dict(
     max_det=1000,            
     seed=0,
     deterministic=True,
-    workers=8,            
-    device=0   
+    workers=8,
+    device=0
 )
+
+# settings that differ from BASE, per run name (runs not listed here use BASE unchanged)
+EXPERIMENTS = {
+    "01_imgsz_960":   dict(imgsz=960, batch=8),             # Part III: larger input size
+    "10_960_scale09": dict(imgsz=960, batch=8, scale=0.9),  # Part IV: + stronger scale augmentation
+}

@@ -7,7 +7,7 @@ import pandas as pd
 import matplotlib
 matplotlib.use("Agg")  
 import matplotlib.pyplot as plt
-from train_config import BASE, RUNS, RESULTS, DATASETS, PREV, OLD_RUNS
+from train_config import BASE, RUNS, RESULTS, DATASETS, PREV
 
 # runs = ["yolo26n_run"]
 runs = ["yolo26n_run", "00_yolo26s", "01_yolo26n", "02_yolo11s", "03_yolo26m",
@@ -34,7 +34,7 @@ def evaluate() -> dict:
         weights = RUNS / run / "weights" / "best.pt"
         run_dir = RUNS / run
         if not weights.exists():              # old project run
-            weights = OLD_RUNS / run / "weights" / "best.pt"
+            weights = PREV / run / "weights" / "best.pt"
             run_dir = PREV / run
         model = YOLO(str(weights))
         args = model.ckpt["train_args"]

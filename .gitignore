@@ -1,5 +1,11 @@
 # training outputs and weights (too big for git; put best.pt in GitHub Releases)
-runs/
+
+runs/*/*
+!runs/*/results.csv
+!runs/*/args.yaml
+!runs/*_test/confusion_matrix*.png
+runs/test_cfg/
+
 *.pt
 *.onnx
 *.torchscript
