@@ -1,0 +1,29 @@
+{
+  "name": "03_yolo26m",
+  "model": "yolo26m.pt",
+  "train_imgsz": 640,
+  "precision": 0.5091015879754012,
+  "recall": 0.3988464539612285,
+  "mAP50": 0.38090732673727706,
+  "mAP50_95": 0.21947656509398283,
+  "per_class_mAP50_95": {
+    "pedestrian": 0.14729468693408543,
+    "people": 0.0690955975798168,
+    "bicycle": 0.06306523907700723,
+    "car": 0.4953029688412456,
+    "van": 0.28587045414390677,
+    "truck": 0.28946772801690124,
+    "tricycle": 0.13149166202665707,
+    "awning-tricycle": 0.13373224597575512,
+    "bus": 0.42372788959363455,
+    "motor": 0.15571717875081836
+  },
+  "speed_ms": {
+    "preprocess": 0.48,
+    "inference": 7.17,
+    "loss": 0.0,
+    "postprocess": 1.3
+  },
+  "epochs_trained": 100,
+  "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU"
+}

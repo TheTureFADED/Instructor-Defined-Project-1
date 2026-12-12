@@ -1,0 +1,10 @@
+{
+  "00_baseline": {
+    "params_M": 9.96,
+    "GFLOPs_640": 22.8
+  },
+  "20_yolo11s": {
+    "params_M": 9.43,
+    "GFLOPs_640": 21.7
+  }
+}

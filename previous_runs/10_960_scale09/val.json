@@ -1,0 +1,31 @@
+{
+  "name": "10_960_scale09",
+  "split": "val",
+  "model": "yolo26s.pt",
+  "train_imgsz": 960,
+  "imgsz": 960,
+  "precision": 0.616544112680318,
+  "recall": 0.4794438882140505,
+  "mAP50": 0.5093323202979189,
+  "mAP50_95": 0.30648899316916756,
+  "per_class_mAP50_95": {
+    "pedestrian": 0.29634167665594474,
+    "people": 0.1873133727735185,
+    "bicycle": 0.13043269821664727,
+    "car": 0.6139665115161275,
+    "van": 0.3810485761774355,
+    "truck": 0.326940028841252,
+    "tricycle": 0.2193737346484172,
+    "awning-tricycle": 0.12602113356086198,
+    "bus": 0.49591364424136125,
+    "motor": 0.2875385550601096
+  },
+  "speed_ms": {
+    "preprocess": 1.17,
+    "inference": 10.81,
+    "loss": 0.0,
+    "postprocess": 2.95
+  },
+  "epochs_trained": 100,
+  "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU"
+}
