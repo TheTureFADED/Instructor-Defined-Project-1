@@ -1,8 +1,6 @@
 # Previous runs (earlier version of this project)
 
-Copied from the earlier VisDrone_YOLO project (repo VisDrone_YOLO26). These runs were trained with an
-earlier, AI-assisted training pipeline, with the settings of `BASE` in `train_config.py`
-(SGD, lr0 0.01, 100 epochs, batch 16, nbs 64, seed 0, max_det 1000, Ultralytics 8.4.215, RTX 3080 Laptop GPU),
+Copied from the earlier practices. These runs were trained with (SGD, lr0 0.01, 100 epochs, batch 16, nbs 64, seed 0, max_det 1000, Ultralytics 8.4.215, RTX 3080 Laptop GPU),
 except that the two 960 px runs used batch 8 (see the table). With nbs 64 the weights are still updated once
 per 64 images in both cases (gradients accumulated over 4 batches of 16 or 8 batches of 8).
 Environment difference: Python 3.12.7 / torch 2.14.1+cu126 (this repo: Python 3.14.7).
