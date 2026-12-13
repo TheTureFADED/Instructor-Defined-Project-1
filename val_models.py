@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 from train_config import BASE, RUNS, RESULTS, DATASETS, PREV
 
 # runs = ["yolo26n_run"]
-runs = ["yolo26n_run", "00_yolo26s", "01_yolo26n", "02_yolo11s", "03_yolo26m",
+runs = [ "00_yolo26s", "01_yolo26n", "02_yolo11s", "03_yolo26m",
         "01_imgsz_960", "10_960_scale09"]   # last two: old project (Part III/IV)
 # runs = ["03_yolo26m"]
 
